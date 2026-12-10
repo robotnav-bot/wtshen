@@ -1,0 +1,41 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: #24272b; font: 16px/1.5 Roboto, Arial, sans-serif; }
+main { max-width: 860px; padding: 38px 26px 72px; margin: 0 auto; }
+a, summary { color: #176cb2; }
+a { text-decoration: none; }
+a:hover, summary:hover { text-decoration: underline; color: #a65920; }
+a:focus-visible, summary:focus-visible { outline: 2px solid #176cb2; outline-offset: 3px; }
+.profile { display: grid; grid-template-columns: minmax(0, 1fr) 205px; align-items: center; gap: 32px; padding: 0 0 26px; }
+h1 { font-size: 2.15rem; line-height: 1.2; font-weight: 650; text-align: center; margin: 0 0 14px; }
+.intro p { margin: 10px 0; }
+.portrait-slot { display: grid; place-items: center; }
+.portrait { max-width: 100%; width: auto; max-height: 220px; border-radius: 3px; }
+nav { display: flex; align-items: center; justify-content: center; gap: 11px; margin-top: 15px; }
+nav span, .resources span { color: #777; }
+h2 { margin: 22px 0 6px; font-size: 1.52rem; font-weight: 500; line-height: 1.3; }
+.section-title { display: flex; align-items: baseline; gap: 18px; }
+small { font-size: .85rem; color: #555; }
+.paper { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 25px; padding: 19px 0; align-items: start; }
+.thumb { display: flex; align-items: center; align-self: center; }
+.thumb img { width: 100%; height: auto; }
+h3 { font-size: 1.04rem; line-height: 1.35; font-weight: 650; margin: 0 0 4px; }
+.paper-info p, .project p { margin: 3px 0; }
+.paper-info .abstract { margin-top: 7px; }
+.year-tag { color: #70757a; font-size: .92rem; padding-top: 2px; }
+.resources { display: flex; align-items: baseline; gap: 7px; flex-wrap: wrap; }
+details { margin-top: 6px; } summary { width: fit-content; cursor: pointer; }
+.project { max-width: 68ch; margin: 18px 0; }
+.skip { position: absolute; left: -10000px; } .skip:focus { left: 8px; background: #fff; }
+@media (max-width: 650px) {
+ main { padding: 25px 20px 50px; }
+ .profile { grid-template-columns: 1fr; gap: 12px; }
+ .portrait-slot { grid-row: 1; } .portrait { max-height: 130px; }
+ .portrait-slot:has(img[hidden]) { display: none; }
+ .paper { grid-template-columns: 125px minmax(0, 1fr); gap: 15px; }
+}
+@media (max-width: 480px) {
+ .paper { display: block; padding: 17px 0 23px; }
+ .thumb { margin-bottom: 10px; max-width: 195px; }
+ .year-tag { display: none; }
+ .section-title { justify-content: space-between; }
+}
